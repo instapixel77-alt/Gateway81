@@ -1,0 +1,736 @@
+[2025-09-16 00:15:26] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 00:15:26] Arquivo .env carregado com sucesso.
+[2025-09-16 00:15:26] Conexão com o banco de dados estabelecida.
+[2025-09-16 00:15:26] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/17356676
+[2025-09-16 00:15:26] Detectado upload de arquivo via formulário.
+[2025-09-16 00:15:26] Arquivo salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/17356676/doc_4_1757981726.pdf
+[2025-09-16 00:44:19] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 00:44:19] Arquivo .env carregado com sucesso.
+[2025-09-16 00:44:19] Conexão com o banco de dados estabelecida.
+[2025-09-16 00:44:19] Detectado upload de imagem via câmera (JSON).
+[2025-09-16 00:44:19] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/17356676/doc_1.jpg
+[2025-09-16 00:45:27] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 00:45:27] Arquivo .env carregado com sucesso.
+[2025-09-16 00:45:27] Conexão com o banco de dados estabelecida.
+[2025-09-16 00:45:27] Detectado upload de imagem via câmera (JSON).
+[2025-09-16 00:45:27] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/17356676/doc_2.jpg
+[2025-09-16 00:47:16] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 00:47:16] Arquivo .env carregado com sucesso.
+[2025-09-16 00:47:16] Conexão com o banco de dados estabelecida.
+[2025-09-16 00:47:16] Detectado upload de imagem via câmera (JSON).
+[2025-09-16 00:47:16] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/17356676/doc_3.jpg
+[2025-09-16 21:02:00] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 21:02:00] Arquivo .env carregado com sucesso.
+[2025-09-16 21:02:00] Conexão com o banco de dados estabelecida.
+[2025-09-16 21:02:00] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/32972090
+[2025-09-16 21:02:00] Detectado upload de imagem via câmera (JSON).
+[2025-09-16 21:02:00] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/32972090/doc_3.jpg
+[2025-09-16 21:03:06] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 21:03:06] Arquivo .env carregado com sucesso.
+[2025-09-16 21:03:06] Conexão com o banco de dados estabelecida.
+[2025-09-16 21:03:06] Detectado upload de imagem via câmera (JSON).
+[2025-09-16 21:03:06] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/32972090/doc_2.jpg
+[2025-09-16 21:03:22] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 21:03:22] Arquivo .env carregado com sucesso.
+[2025-09-16 21:03:22] Conexão com o banco de dados estabelecida.
+[2025-09-16 21:03:22] Detectado upload de imagem via câmera (JSON).
+[2025-09-16 21:03:22] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/32972090/doc_1.jpg
+[2025-09-16 22:16:04] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 22:16:04] Arquivo .env carregado com sucesso.
+[2025-09-16 22:16:04] Conexão com o banco de dados estabelecida.
+[2025-09-16 22:16:04] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/28312915
+[2025-09-16 22:16:04] Detectado upload de arquivo via formulário.
+[2025-09-16 22:16:04] Arquivo salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/28312915/doc_4_1758060964.pdf
+[2025-09-16 22:17:52] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 22:17:52] Arquivo .env carregado com sucesso.
+[2025-09-16 22:17:52] Conexão com o banco de dados estabelecida.
+[2025-09-16 22:17:52] Detectado upload de imagem via câmera (JSON).
+[2025-09-16 22:17:52] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/28312915/doc_1.jpg
+[2025-09-16 22:18:18] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 22:18:18] Arquivo .env carregado com sucesso.
+[2025-09-16 22:18:18] Conexão com o banco de dados estabelecida.
+[2025-09-16 22:18:18] Detectado upload de imagem via câmera (JSON).
+[2025-09-16 22:18:18] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/28312915/doc_2.jpg
+[2025-09-16 22:20:08] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-16 22:20:08] Arquivo .env carregado com sucesso.
+[2025-09-16 22:20:08] Conexão com o banco de dados estabelecida.
+[2025-09-16 22:20:08] Detectado upload de imagem via câmera (JSON).
+[2025-09-16 22:20:08] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/28312915/doc_3.jpg
+[2025-09-17 15:32:13] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-17 15:32:13] Arquivo .env carregado com sucesso.
+[2025-09-17 15:32:13] Conexão com o banco de dados estabelecida.
+[2025-09-17 15:32:13] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/63804728
+[2025-09-17 15:32:13] Detectado upload de imagem via câmera (JSON).
+[2025-09-17 15:32:13] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63804728/doc_1.jpg
+[2025-09-17 15:32:26] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-17 15:32:26] Arquivo .env carregado com sucesso.
+[2025-09-17 15:32:26] Conexão com o banco de dados estabelecida.
+[2025-09-17 15:32:26] Detectado upload de imagem via câmera (JSON).
+[2025-09-17 15:32:26] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63804728/doc_2.jpg
+[2025-09-17 15:33:09] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-17 15:33:09] Arquivo .env carregado com sucesso.
+[2025-09-17 15:33:09] Conexão com o banco de dados estabelecida.
+[2025-09-17 15:33:09] Detectado upload de imagem via câmera (JSON).
+[2025-09-17 15:33:09] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63804728/doc_3.jpg
+[2025-09-21 20:03:18] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:03:18] Arquivo .env carregado com sucesso.
+[2025-09-21 20:03:18] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:03:18] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/76488081
+[2025-09-21 20:03:18] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:03:18] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76488081/doc_1.jpg
+[2025-09-21 20:03:41] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:03:41] Arquivo .env carregado com sucesso.
+[2025-09-21 20:03:41] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:03:41] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:03:41] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76488081/doc_2.jpg
+[2025-09-21 20:05:18] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:05:18] Arquivo .env carregado com sucesso.
+[2025-09-21 20:05:18] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:05:18] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:05:18] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76488081/doc_3.jpg
+[2025-09-21 20:12:02] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:12:02] Arquivo .env carregado com sucesso.
+[2025-09-21 20:12:02] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:12:02] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176
+[2025-09-21 20:12:02] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:12:02] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_1.jpg
+[2025-09-21 20:12:06] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:12:06] Arquivo .env carregado com sucesso.
+[2025-09-21 20:12:06] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:12:06] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:12:06] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_1.jpg
+[2025-09-21 20:12:18] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:12:18] Arquivo .env carregado com sucesso.
+[2025-09-21 20:12:18] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:12:18] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:12:18] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_1.jpg
+[2025-09-21 20:12:19] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:12:19] Arquivo .env carregado com sucesso.
+[2025-09-21 20:12:19] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:12:19] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:12:19] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_1.jpg
+[2025-09-21 20:12:19] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:12:19] Arquivo .env carregado com sucesso.
+[2025-09-21 20:12:19] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:12:19] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:12:19] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_1.jpg
+[2025-09-21 20:12:48] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:12:48] Arquivo .env carregado com sucesso.
+[2025-09-21 20:12:48] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:12:48] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:12:48] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_2.jpg
+[2025-09-21 20:13:44] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:13:44] Arquivo .env carregado com sucesso.
+[2025-09-21 20:13:44] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:13:44] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:13:44] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_3.jpg
+[2025-09-21 20:13:45] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:13:45] Arquivo .env carregado com sucesso.
+[2025-09-21 20:13:45] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:13:45] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:13:45] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_3.jpg
+[2025-09-21 20:13:45] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:13:45] Arquivo .env carregado com sucesso.
+[2025-09-21 20:13:45] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:13:45] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:13:45] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_3.jpg
+[2025-09-21 20:13:45] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:13:45] Arquivo .env carregado com sucesso.
+[2025-09-21 20:13:45] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:13:45] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:13:45] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_3.jpg
+[2025-09-21 20:13:46] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:13:46] Arquivo .env carregado com sucesso.
+[2025-09-21 20:13:46] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:13:46] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:13:46] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_3.jpg
+[2025-09-21 20:13:46] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:13:46] Arquivo .env carregado com sucesso.
+[2025-09-21 20:13:46] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:13:46] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:13:46] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_3.jpg
+[2025-09-21 20:13:46] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:13:46] Arquivo .env carregado com sucesso.
+[2025-09-21 20:13:46] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:13:46] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:13:46] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_3.jpg
+[2025-09-21 20:13:46] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 20:13:46] Arquivo .env carregado com sucesso.
+[2025-09-21 20:13:46] Conexão com o banco de dados estabelecida.
+[2025-09-21 20:13:46] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 20:13:46] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/92274176/doc_3.jpg
+[2025-09-21 23:04:21] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 23:04:21] Arquivo .env carregado com sucesso.
+[2025-09-21 23:04:21] Conexão com o banco de dados estabelecida.
+[2025-09-21 23:04:21] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/30870661
+[2025-09-21 23:04:21] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 23:04:21] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/30870661/doc_1.jpg
+[2025-09-21 23:06:22] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 23:06:22] Arquivo .env carregado com sucesso.
+[2025-09-21 23:06:22] Conexão com o banco de dados estabelecida.
+[2025-09-21 23:06:22] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 23:06:22] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/30870661/doc_2.jpg
+[2025-09-21 23:08:45] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-21 23:08:45] Arquivo .env carregado com sucesso.
+[2025-09-21 23:08:45] Conexão com o banco de dados estabelecida.
+[2025-09-21 23:08:45] Detectado upload de imagem via câmera (JSON).
+[2025-09-21 23:08:45] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/30870661/doc_3.jpg
+[2025-09-22 14:04:08] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:04:08] Arquivo .env carregado com sucesso.
+[2025-09-22 14:04:08] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:04:08] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839
+[2025-09-22 14:04:08] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:04:08] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_1.jpg
+[2025-09-22 14:05:18] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:05:18] Arquivo .env carregado com sucesso.
+[2025-09-22 14:05:18] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:05:18] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:05:18] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_2.jpg
+[2025-09-22 14:05:22] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:05:22] Arquivo .env carregado com sucesso.
+[2025-09-22 14:05:22] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:05:22] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:05:22] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_2.jpg
+[2025-09-22 14:05:23] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:05:23] Arquivo .env carregado com sucesso.
+[2025-09-22 14:05:23] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:05:23] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:05:23] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_2.jpg
+[2025-09-22 14:05:23] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:05:23] Arquivo .env carregado com sucesso.
+[2025-09-22 14:05:23] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:05:23] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:05:23] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_2.jpg
+[2025-09-22 14:05:23] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:05:23] Arquivo .env carregado com sucesso.
+[2025-09-22 14:05:23] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:05:23] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:05:23] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_2.jpg
+[2025-09-22 14:06:36] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:36] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:36] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:36] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:36] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:36] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:36] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:36] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:36] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:36] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:37] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:37] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:37] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:37] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:37] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:37] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:37] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:37] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:37] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:37] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:37] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:37] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:37] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:37] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:37] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:37] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:37] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:37] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:37] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:37] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:38] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:38] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:38] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:38] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:38] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:38] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:38] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:38] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:38] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:38] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:38] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:38] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:38] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:38] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:38] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 14:06:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 14:06:38] Arquivo .env carregado com sucesso.
+[2025-09-22 14:06:38] Conexão com o banco de dados estabelecida.
+[2025-09-22 14:06:38] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 14:06:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 21:01:01] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 21:01:01] Arquivo .env carregado com sucesso.
+[2025-09-22 21:01:01] Conexão com o banco de dados estabelecida.
+[2025-09-22 21:01:01] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 21:01:01] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_2.jpg
+[2025-09-22 21:01:44] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 21:01:44] Arquivo .env carregado com sucesso.
+[2025-09-22 21:01:44] Conexão com o banco de dados estabelecida.
+[2025-09-22 21:01:44] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 21:01:44] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_1.jpg
+[2025-09-22 21:03:50] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 21:03:50] Arquivo .env carregado com sucesso.
+[2025-09-22 21:03:50] Conexão com o banco de dados estabelecida.
+[2025-09-22 21:03:50] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 21:03:50] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/47916839/doc_3.jpg
+[2025-09-22 21:33:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 21:33:38] Arquivo .env carregado com sucesso.
+[2025-09-22 21:33:38] Conexão com o banco de dados estabelecida.
+[2025-09-22 21:33:38] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/38119433
+[2025-09-22 21:33:38] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 21:33:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/38119433/doc_1.jpg
+[2025-09-22 21:34:10] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 21:34:10] Arquivo .env carregado com sucesso.
+[2025-09-22 21:34:10] Conexão com o banco de dados estabelecida.
+[2025-09-22 21:34:10] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 21:34:10] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/38119433/doc_2.jpg
+[2025-09-22 21:35:15] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-22 21:35:15] Arquivo .env carregado com sucesso.
+[2025-09-22 21:35:15] Conexão com o banco de dados estabelecida.
+[2025-09-22 21:35:15] Detectado upload de imagem via câmera (JSON).
+[2025-09-22 21:35:15] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/38119433/doc_3.jpg
+[2025-09-23 13:47:36] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-23 13:47:36] Arquivo .env carregado com sucesso.
+[2025-09-23 13:47:36] Conexão com o banco de dados estabelecida.
+[2025-09-23 13:47:36] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/85539184
+[2025-09-23 13:47:36] Detectado upload de imagem via câmera (JSON).
+[2025-09-23 13:47:36] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/85539184/doc_1.jpg
+[2025-09-23 13:47:51] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-23 13:47:51] Arquivo .env carregado com sucesso.
+[2025-09-23 13:47:51] Conexão com o banco de dados estabelecida.
+[2025-09-23 13:47:51] Detectado upload de imagem via câmera (JSON).
+[2025-09-23 13:47:51] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/85539184/doc_2.jpg
+[2025-09-23 13:48:53] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-23 13:48:53] Arquivo .env carregado com sucesso.
+[2025-09-23 13:48:53] Conexão com o banco de dados estabelecida.
+[2025-09-23 13:48:53] Detectado upload de imagem via câmera (JSON).
+[2025-09-23 13:48:53] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/85539184/doc_3.jpg
+[2025-09-24 17:44:09] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-24 17:44:09] Arquivo .env carregado com sucesso.
+[2025-09-24 17:44:09] Conexão com o banco de dados estabelecida.
+[2025-09-24 17:44:09] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/11659265
+[2025-09-24 17:44:09] Detectado upload de imagem via câmera (JSON).
+[2025-09-24 17:44:09] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/11659265/doc_1.jpg
+[2025-09-24 17:44:41] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-24 17:44:41] Arquivo .env carregado com sucesso.
+[2025-09-24 17:44:41] Conexão com o banco de dados estabelecida.
+[2025-09-24 17:44:41] Detectado upload de imagem via câmera (JSON).
+[2025-09-24 17:44:41] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/11659265/doc_2.jpg
+[2025-09-24 17:46:32] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-24 17:46:32] Arquivo .env carregado com sucesso.
+[2025-09-24 17:46:32] Conexão com o banco de dados estabelecida.
+[2025-09-24 17:46:32] Detectado upload de imagem via câmera (JSON).
+[2025-09-24 17:46:32] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/11659265/doc_3.jpg
+[2025-09-25 14:03:59] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-25 14:03:59] Arquivo .env carregado com sucesso.
+[2025-09-25 14:03:59] Conexão com o banco de dados estabelecida.
+[2025-09-25 14:03:59] Detectado upload de imagem via câmera (JSON).
+[2025-09-25 14:03:59] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76488081/doc_1.jpg
+[2025-09-25 14:04:18] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-25 14:04:18] Arquivo .env carregado com sucesso.
+[2025-09-25 14:04:18] Conexão com o banco de dados estabelecida.
+[2025-09-25 14:04:18] Detectado upload de imagem via câmera (JSON).
+[2025-09-25 14:04:18] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76488081/doc_2.jpg
+[2025-09-25 14:05:10] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-25 14:05:10] Arquivo .env carregado com sucesso.
+[2025-09-25 14:05:10] Conexão com o banco de dados estabelecida.
+[2025-09-25 14:05:10] Detectado upload de imagem via câmera (JSON).
+[2025-09-25 14:05:10] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76488081/doc_3.jpg
+[2025-09-25 14:08:34] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-25 14:08:34] Arquivo .env carregado com sucesso.
+[2025-09-25 14:08:34] Conexão com o banco de dados estabelecida.
+[2025-09-25 14:08:34] Detectado upload de imagem via câmera (JSON).
+[2025-09-25 14:08:34] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76488081/doc_1.jpg
+[2025-09-25 14:09:01] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-25 14:09:01] Arquivo .env carregado com sucesso.
+[2025-09-25 14:09:01] Conexão com o banco de dados estabelecida.
+[2025-09-25 14:09:01] Detectado upload de imagem via câmera (JSON).
+[2025-09-25 14:09:01] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76488081/doc_2.jpg
+[2025-09-25 14:10:18] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-25 14:10:18] Arquivo .env carregado com sucesso.
+[2025-09-25 14:10:18] Conexão com o banco de dados estabelecida.
+[2025-09-25 14:10:18] Detectado upload de imagem via câmera (JSON).
+[2025-09-25 14:10:18] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76488081/doc_3.jpg
+[2025-09-26 19:14:31] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-26 19:14:31] Arquivo .env carregado com sucesso.
+[2025-09-26 19:14:31] Conexão com o banco de dados estabelecida.
+[2025-09-26 19:14:31] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/76029179
+[2025-09-26 19:14:31] Detectado upload de imagem via câmera (JSON).
+[2025-09-26 19:14:31] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76029179/doc_1.jpg
+[2025-09-26 19:14:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-26 19:14:38] Arquivo .env carregado com sucesso.
+[2025-09-26 19:14:38] Conexão com o banco de dados estabelecida.
+[2025-09-26 19:14:38] Detectado upload de imagem via câmera (JSON).
+[2025-09-26 19:14:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76029179/doc_2.jpg
+[2025-09-26 19:14:50] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-26 19:14:50] Arquivo .env carregado com sucesso.
+[2025-09-26 19:14:50] Conexão com o banco de dados estabelecida.
+[2025-09-26 19:14:50] Detectado upload de imagem via câmera (JSON).
+[2025-09-26 19:14:50] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/76029179/doc_3.jpg
+[2025-09-26 19:55:26] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-26 19:55:26] Arquivo .env carregado com sucesso.
+[2025-09-26 19:55:26] Conexão com o banco de dados estabelecida.
+[2025-09-26 19:55:26] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/24818982
+[2025-09-26 19:55:26] Detectado upload de imagem via câmera (JSON).
+[2025-09-26 19:55:26] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/24818982/doc_1.jpg
+[2025-09-26 19:55:39] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-26 19:55:39] Arquivo .env carregado com sucesso.
+[2025-09-26 19:55:39] Conexão com o banco de dados estabelecida.
+[2025-09-26 19:55:39] Detectado upload de imagem via câmera (JSON).
+[2025-09-26 19:55:39] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/24818982/doc_2.jpg
+[2025-09-26 19:56:33] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-26 19:56:33] Arquivo .env carregado com sucesso.
+[2025-09-26 19:56:33] Conexão com o banco de dados estabelecida.
+[2025-09-26 19:56:33] Detectado upload de imagem via câmera (JSON).
+[2025-09-26 19:56:33] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/24818982/doc_3.jpg
+[2025-09-29 18:08:12] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-29 18:08:12] Arquivo .env carregado com sucesso.
+[2025-09-29 18:08:12] Conexão com o banco de dados estabelecida.
+[2025-09-29 18:08:12] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/27725924
+[2025-09-29 18:08:12] Detectado upload de imagem via câmera (JSON).
+[2025-09-29 18:08:12] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/27725924/doc_1.jpg
+[2025-09-29 18:08:37] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-29 18:08:37] Arquivo .env carregado com sucesso.
+[2025-09-29 18:08:37] Conexão com o banco de dados estabelecida.
+[2025-09-29 18:08:37] Detectado upload de imagem via câmera (JSON).
+[2025-09-29 18:08:37] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/27725924/doc_2.jpg
+[2025-09-29 18:09:26] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-29 18:09:26] Arquivo .env carregado com sucesso.
+[2025-09-29 18:09:26] Conexão com o banco de dados estabelecida.
+[2025-09-29 18:09:26] Detectado upload de imagem via câmera (JSON).
+[2025-09-29 18:09:26] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/27725924/doc_3.jpg
+[2025-09-29 22:37:58] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-29 22:37:58] Arquivo .env carregado com sucesso.
+[2025-09-29 22:37:58] Conexão com o banco de dados estabelecida.
+[2025-09-29 22:37:58] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/15363794
+[2025-09-29 22:37:58] Detectado upload de imagem via câmera (JSON).
+[2025-09-29 22:37:58] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/15363794/doc_1.jpg
+[2025-09-29 22:38:19] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-29 22:38:19] Arquivo .env carregado com sucesso.
+[2025-09-29 22:38:19] Conexão com o banco de dados estabelecida.
+[2025-09-29 22:38:19] Detectado upload de imagem via câmera (JSON).
+[2025-09-29 22:38:19] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/15363794/doc_2.jpg
+[2025-09-29 22:39:05] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-09-29 22:39:05] Arquivo .env carregado com sucesso.
+[2025-09-29 22:39:05] Conexão com o banco de dados estabelecida.
+[2025-09-29 22:39:05] Detectado upload de imagem via câmera (JSON).
+[2025-09-29 22:39:05] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/15363794/doc_3.jpg
+[2025-10-01 11:35:23] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-01 11:35:23] Arquivo .env carregado com sucesso.
+[2025-10-01 11:35:23] Conexão com o banco de dados estabelecida.
+[2025-10-01 11:35:23] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/50388723
+[2025-10-01 11:35:23] Detectado upload de imagem via câmera (JSON).
+[2025-10-01 11:35:23] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/50388723/doc_1.jpg
+[2025-10-01 18:19:09] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-01 18:19:09] Arquivo .env carregado com sucesso.
+[2025-10-01 18:19:09] Conexão com o banco de dados estabelecida.
+[2025-10-01 18:19:09] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/30732055
+[2025-10-01 18:19:09] Detectado upload de imagem via câmera (JSON).
+[2025-10-01 18:19:09] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/30732055/doc_1.jpg
+[2025-10-01 18:19:28] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-01 18:19:28] Arquivo .env carregado com sucesso.
+[2025-10-01 18:19:28] Conexão com o banco de dados estabelecida.
+[2025-10-01 18:19:28] Detectado upload de imagem via câmera (JSON).
+[2025-10-01 18:19:28] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/30732055/doc_2.jpg
+[2025-10-01 18:20:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-01 18:20:38] Arquivo .env carregado com sucesso.
+[2025-10-01 18:20:38] Conexão com o banco de dados estabelecida.
+[2025-10-01 18:20:38] Detectado upload de imagem via câmera (JSON).
+[2025-10-01 18:20:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/30732055/doc_3.jpg
+[2025-10-03 03:09:36] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-03 03:09:36] Arquivo .env carregado com sucesso.
+[2025-10-03 03:09:36] Conexão com o banco de dados estabelecida.
+[2025-10-03 03:09:36] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/94313992
+[2025-10-03 03:09:36] Detectado upload de imagem via câmera (JSON).
+[2025-10-03 03:09:36] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/94313992/doc_1.jpg
+[2025-10-03 03:10:22] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-03 03:10:22] Arquivo .env carregado com sucesso.
+[2025-10-03 03:10:22] Conexão com o banco de dados estabelecida.
+[2025-10-03 03:10:22] Detectado upload de imagem via câmera (JSON).
+[2025-10-03 03:10:22] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/94313992/doc_2.jpg
+[2025-10-03 03:11:06] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-03 03:11:06] Arquivo .env carregado com sucesso.
+[2025-10-03 03:11:06] Conexão com o banco de dados estabelecida.
+[2025-10-03 03:11:06] Detectado upload de imagem via câmera (JSON).
+[2025-10-03 03:11:06] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/94313992/doc_3.jpg
+[2025-10-03 11:40:19] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-03 11:40:19] Arquivo .env carregado com sucesso.
+[2025-10-03 11:40:19] Conexão com o banco de dados estabelecida.
+[2025-10-03 11:40:19] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/69496668
+[2025-10-03 11:40:19] Detectado upload de arquivo via formulário.
+[2025-10-03 11:40:19] Arquivo salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/69496668/doc_4_1759491619.jpg
+[2025-10-05 20:42:07] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-05 20:42:07] Arquivo .env carregado com sucesso.
+[2025-10-05 20:42:07] Conexão com o banco de dados estabelecida.
+[2025-10-05 20:42:07] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/71647584
+[2025-10-05 20:42:07] Detectado upload de imagem via câmera (JSON).
+[2025-10-05 20:42:07] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/71647584/doc_1.jpg
+[2025-10-05 20:42:15] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-05 20:42:15] Arquivo .env carregado com sucesso.
+[2025-10-05 20:42:15] Conexão com o banco de dados estabelecida.
+[2025-10-05 20:42:15] Detectado upload de imagem via câmera (JSON).
+[2025-10-05 20:42:15] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/71647584/doc_2.jpg
+[2025-10-05 20:42:36] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-05 20:42:36] Arquivo .env carregado com sucesso.
+[2025-10-05 20:42:36] Conexão com o banco de dados estabelecida.
+[2025-10-05 20:42:36] Detectado upload de imagem via câmera (JSON).
+[2025-10-05 20:42:36] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/71647584/doc_3.jpg
+[2025-10-07 14:42:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-07 14:42:38] Arquivo .env carregado com sucesso.
+[2025-10-07 14:42:38] Conexão com o banco de dados estabelecida.
+[2025-10-07 14:42:38] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/66234674
+[2025-10-07 14:42:38] Detectado upload de imagem via câmera (JSON).
+[2025-10-07 14:42:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/66234674/doc_1.jpg
+[2025-10-07 14:43:23] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-07 14:43:23] Arquivo .env carregado com sucesso.
+[2025-10-07 14:43:23] Conexão com o banco de dados estabelecida.
+[2025-10-07 14:43:23] Detectado upload de imagem via câmera (JSON).
+[2025-10-07 14:43:23] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/66234674/doc_2.jpg
+[2025-10-07 14:45:17] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-07 14:45:17] Arquivo .env carregado com sucesso.
+[2025-10-07 14:45:17] Conexão com o banco de dados estabelecida.
+[2025-10-07 14:45:17] Detectado upload de imagem via câmera (JSON).
+[2025-10-07 14:45:17] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/66234674/doc_3.jpg
+[2025-10-07 14:50:45] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-07 14:50:45] Arquivo .env carregado com sucesso.
+[2025-10-07 14:50:45] Conexão com o banco de dados estabelecida.
+[2025-10-07 14:50:45] Detectado upload de arquivo via formulário.
+[2025-10-07 14:50:45] Erro no upload do arquivo. Código do erro: 4
+[2025-10-07 14:51:16] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-07 14:51:16] Arquivo .env carregado com sucesso.
+[2025-10-07 14:51:16] Conexão com o banco de dados estabelecida.
+[2025-10-07 14:51:16] Detectado upload de arquivo via formulário.
+[2025-10-07 14:51:16] Arquivo salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/66234674/doc_4_1759848676.jpg
+[2025-10-07 18:23:31] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-07 18:23:31] Arquivo .env carregado com sucesso.
+[2025-10-07 18:23:31] Conexão com o banco de dados estabelecida.
+[2025-10-07 18:23:31] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/90016117
+[2025-10-07 18:23:31] Detectado upload de imagem via câmera (JSON).
+[2025-10-07 18:23:31] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/90016117/doc_1.jpg
+[2025-10-07 18:23:42] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-07 18:23:42] Arquivo .env carregado com sucesso.
+[2025-10-07 18:23:42] Conexão com o banco de dados estabelecida.
+[2025-10-07 18:23:42] Detectado upload de imagem via câmera (JSON).
+[2025-10-07 18:23:42] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/90016117/doc_2.jpg
+[2025-10-07 18:24:19] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-07 18:24:19] Arquivo .env carregado com sucesso.
+[2025-10-07 18:24:19] Conexão com o banco de dados estabelecida.
+[2025-10-07 18:24:19] Detectado upload de imagem via câmera (JSON).
+[2025-10-07 18:24:19] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/90016117/doc_3.jpg
+[2025-10-08 17:01:50] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-08 17:01:50] Arquivo .env carregado com sucesso.
+[2025-10-08 17:01:50] Conexão com o banco de dados estabelecida.
+[2025-10-08 17:01:50] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/17276706
+[2025-10-08 17:01:50] Detectado upload de imagem via câmera (JSON).
+[2025-10-08 17:01:50] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/17276706/doc_1.jpg
+[2025-10-08 17:01:59] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-08 17:01:59] Arquivo .env carregado com sucesso.
+[2025-10-08 17:01:59] Conexão com o banco de dados estabelecida.
+[2025-10-08 17:01:59] Detectado upload de imagem via câmera (JSON).
+[2025-10-08 17:01:59] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/17276706/doc_2.jpg
+[2025-10-08 17:02:08] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-08 17:02:08] Arquivo .env carregado com sucesso.
+[2025-10-08 17:02:08] Conexão com o banco de dados estabelecida.
+[2025-10-08 17:02:08] Detectado upload de imagem via câmera (JSON).
+[2025-10-08 17:02:08] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/17276706/doc_3.jpg
+[2025-10-09 21:59:24] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-09 21:59:24] Arquivo .env carregado com sucesso.
+[2025-10-09 21:59:24] Conexão com o banco de dados estabelecida.
+[2025-10-09 21:59:24] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/71262436
+[2025-10-09 21:59:24] Detectado upload de imagem via câmera (JSON).
+[2025-10-09 21:59:24] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/71262436/doc_1.jpg
+[2025-10-09 21:59:41] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-09 21:59:41] Arquivo .env carregado com sucesso.
+[2025-10-09 21:59:41] Conexão com o banco de dados estabelecida.
+[2025-10-09 21:59:41] Detectado upload de imagem via câmera (JSON).
+[2025-10-09 21:59:41] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/71262436/doc_2.jpg
+[2025-10-09 22:00:01] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-09 22:00:01] Arquivo .env carregado com sucesso.
+[2025-10-09 22:00:01] Conexão com o banco de dados estabelecida.
+[2025-10-09 22:00:01] Detectado upload de imagem via câmera (JSON).
+[2025-10-09 22:00:01] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/71262436/doc_3.jpg
+[2025-10-11 02:29:47] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 02:29:47] Arquivo .env carregado com sucesso.
+[2025-10-11 02:29:47] Conexão com o banco de dados estabelecida.
+[2025-10-11 02:29:47] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527
+[2025-10-11 02:29:47] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 02:29:47] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_2.jpg
+[2025-10-11 02:30:53] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 02:30:53] Arquivo .env carregado com sucesso.
+[2025-10-11 02:30:53] Conexão com o banco de dados estabelecida.
+[2025-10-11 02:30:53] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 02:30:53] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_1.jpg
+[2025-10-11 12:48:14] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 12:48:14] Arquivo .env carregado com sucesso.
+[2025-10-11 12:48:14] Conexão com o banco de dados estabelecida.
+[2025-10-11 12:48:14] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 12:48:14] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_1.jpg
+[2025-10-11 12:48:29] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 12:48:29] Arquivo .env carregado com sucesso.
+[2025-10-11 12:48:29] Conexão com o banco de dados estabelecida.
+[2025-10-11 12:48:29] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 12:48:29] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_2.jpg
+[2025-10-11 12:48:56] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 12:48:56] Arquivo .env carregado com sucesso.
+[2025-10-11 12:48:56] Conexão com o banco de dados estabelecida.
+[2025-10-11 12:48:56] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 12:48:56] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_3.jpg
+[2025-10-11 12:54:17] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 12:54:17] Arquivo .env carregado com sucesso.
+[2025-10-11 12:54:17] Conexão com o banco de dados estabelecida.
+[2025-10-11 12:54:17] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 12:54:17] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_2.jpg
+[2025-10-11 12:54:30] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 12:54:30] Arquivo .env carregado com sucesso.
+[2025-10-11 12:54:30] Conexão com o banco de dados estabelecida.
+[2025-10-11 12:54:30] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 12:54:30] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_1.jpg
+[2025-10-11 13:01:16] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 13:01:16] Arquivo .env carregado com sucesso.
+[2025-10-11 13:01:16] Conexão com o banco de dados estabelecida.
+[2025-10-11 13:01:16] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 13:01:16] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_3.jpg
+[2025-10-11 13:06:59] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 13:06:59] Arquivo .env carregado com sucesso.
+[2025-10-11 13:06:59] Conexão com o banco de dados estabelecida.
+[2025-10-11 13:06:59] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 13:06:59] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_1.jpg
+[2025-10-11 13:07:19] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 13:07:19] Arquivo .env carregado com sucesso.
+[2025-10-11 13:07:19] Conexão com o banco de dados estabelecida.
+[2025-10-11 13:07:19] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 13:07:19] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_2.jpg
+[2025-10-11 13:08:12] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 13:08:12] Arquivo .env carregado com sucesso.
+[2025-10-11 13:08:12] Conexão com o banco de dados estabelecida.
+[2025-10-11 13:08:12] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 13:08:12] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_3.jpg
+[2025-10-11 13:50:44] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 13:50:44] Arquivo .env carregado com sucesso.
+[2025-10-11 13:50:44] Conexão com o banco de dados estabelecida.
+[2025-10-11 13:50:44] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 13:50:44] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_1.jpg
+[2025-10-11 13:50:57] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 13:50:57] Arquivo .env carregado com sucesso.
+[2025-10-11 13:50:57] Conexão com o banco de dados estabelecida.
+[2025-10-11 13:50:57] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 13:50:57] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_2.jpg
+[2025-10-11 13:51:53] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 13:51:53] Arquivo .env carregado com sucesso.
+[2025-10-11 13:51:53] Conexão com o banco de dados estabelecida.
+[2025-10-11 13:51:53] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 13:51:53] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/63214527/doc_3.jpg
+[2025-10-11 15:46:32] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 15:46:32] Arquivo .env carregado com sucesso.
+[2025-10-11 15:46:32] Conexão com o banco de dados estabelecida.
+[2025-10-11 15:46:32] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/32154453
+[2025-10-11 15:46:32] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 15:46:32] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/32154453/doc_1.jpg
+[2025-10-11 15:46:46] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 15:46:46] Arquivo .env carregado com sucesso.
+[2025-10-11 15:46:46] Conexão com o banco de dados estabelecida.
+[2025-10-11 15:46:46] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 15:46:46] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/32154453/doc_2.jpg
+[2025-10-11 15:47:24] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 15:47:24] Arquivo .env carregado com sucesso.
+[2025-10-11 15:47:24] Conexão com o banco de dados estabelecida.
+[2025-10-11 15:47:24] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 15:47:24] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/32154453/doc_3.jpg
+[2025-10-11 15:47:51] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 15:47:51] Arquivo .env carregado com sucesso.
+[2025-10-11 15:47:51] Conexão com o banco de dados estabelecida.
+[2025-10-11 15:47:51] Detectado upload de arquivo via formulário.
+[2025-10-11 15:47:51] Arquivo salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/32154453/doc_4_1760197671.pdf
+[2025-10-11 16:23:16] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 16:23:16] Arquivo .env carregado com sucesso.
+[2025-10-11 16:23:16] Conexão com o banco de dados estabelecida.
+[2025-10-11 16:23:16] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/33711282
+[2025-10-11 16:23:16] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 16:23:16] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/33711282/doc_1.jpg
+[2025-10-11 16:23:36] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 16:23:36] Arquivo .env carregado com sucesso.
+[2025-10-11 16:23:36] Conexão com o banco de dados estabelecida.
+[2025-10-11 16:23:36] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 16:23:36] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/33711282/doc_2.jpg
+[2025-10-11 16:24:59] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 16:24:59] Arquivo .env carregado com sucesso.
+[2025-10-11 16:24:59] Conexão com o banco de dados estabelecida.
+[2025-10-11 16:24:59] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 16:24:59] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/33711282/doc_3.jpg
+[2025-10-11 21:09:12] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 21:09:12] Arquivo .env carregado com sucesso.
+[2025-10-11 21:09:12] Conexão com o banco de dados estabelecida.
+[2025-10-11 21:09:12] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/15504960
+[2025-10-11 21:09:12] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 21:09:12] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/15504960/doc_1.jpg
+[2025-10-11 21:09:26] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 21:09:26] Arquivo .env carregado com sucesso.
+[2025-10-11 21:09:26] Conexão com o banco de dados estabelecida.
+[2025-10-11 21:09:26] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 21:09:26] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/15504960/doc_2.jpg
+[2025-10-11 21:09:44] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-11 21:09:44] Arquivo .env carregado com sucesso.
+[2025-10-11 21:09:44] Conexão com o banco de dados estabelecida.
+[2025-10-11 21:09:44] Detectado upload de imagem via câmera (JSON).
+[2025-10-11 21:09:44] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/15504960/doc_3.jpg
+[2025-10-13 16:31:13] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-13 16:31:13] Arquivo .env carregado com sucesso.
+[2025-10-13 16:31:13] Conexão com o banco de dados estabelecida.
+[2025-10-13 16:31:13] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/89509615
+[2025-10-13 16:31:13] Detectado upload de imagem via câmera (JSON).
+[2025-10-13 16:31:13] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/89509615/doc_1.jpg
+[2025-10-13 16:31:33] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-13 16:31:33] Arquivo .env carregado com sucesso.
+[2025-10-13 16:31:33] Conexão com o banco de dados estabelecida.
+[2025-10-13 16:31:33] Detectado upload de imagem via câmera (JSON).
+[2025-10-13 16:31:33] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/89509615/doc_2.jpg
+[2025-10-13 16:31:57] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-13 16:31:57] Arquivo .env carregado com sucesso.
+[2025-10-13 16:31:57] Conexão com o banco de dados estabelecida.
+[2025-10-13 16:31:57] Detectado upload de imagem via câmera (JSON).
+[2025-10-13 16:31:57] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/89509615/doc_3.jpg
+[2025-10-14 12:45:56] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-14 12:45:56] Arquivo .env carregado com sucesso.
+[2025-10-14 12:45:56] Conexão com o banco de dados estabelecida.
+[2025-10-14 12:45:56] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/69512359
+[2025-10-14 12:45:56] Detectado upload de imagem via câmera (JSON).
+[2025-10-14 12:45:56] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/69512359/doc_1.jpg
+[2025-10-14 12:46:54] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-14 12:46:54] Arquivo .env carregado com sucesso.
+[2025-10-14 12:46:54] Conexão com o banco de dados estabelecida.
+[2025-10-14 12:46:54] Detectado upload de imagem via câmera (JSON).
+[2025-10-14 12:46:54] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/69512359/doc_2.jpg
+[2025-10-14 12:47:11] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-14 12:47:11] Arquivo .env carregado com sucesso.
+[2025-10-14 12:47:12] Conexão com o banco de dados estabelecida.
+[2025-10-14 12:47:12] Detectado upload de imagem via câmera (JSON).
+[2025-10-14 12:47:12] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/69512359/doc_3.jpg
+[2025-10-14 19:19:22] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-14 19:19:22] Arquivo .env carregado com sucesso.
+[2025-10-14 19:19:22] Conexão com o banco de dados estabelecida.
+[2025-10-14 19:19:22] Diretório de usuário criado: /home/u463391921/domains/silverpay.io/public_html/user_documents/51382156
+[2025-10-14 19:19:22] Detectado upload de imagem via câmera (JSON).
+[2025-10-14 19:19:22] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/51382156/doc_1.jpg
+[2025-10-14 19:19:38] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-14 19:19:38] Arquivo .env carregado com sucesso.
+[2025-10-14 19:19:38] Conexão com o banco de dados estabelecida.
+[2025-10-14 19:19:38] Detectado upload de imagem via câmera (JSON).
+[2025-10-14 19:19:38] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/51382156/doc_2.jpg
+[2025-10-14 19:19:52] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-14 19:19:52] Arquivo .env carregado com sucesso.
+[2025-10-14 19:19:52] Conexão com o banco de dados estabelecida.
+[2025-10-14 19:19:52] Detectado upload de imagem via câmera (JSON).
+[2025-10-14 19:19:52] Arquivo da câmera salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/51382156/doc_3.jpg
+[2025-10-14 19:20:04] Requisição recebida para enviar_documento.php. Tentando carregar o ambiente...
+[2025-10-14 19:20:04] Arquivo .env carregado com sucesso.
+[2025-10-14 19:20:04] Conexão com o banco de dados estabelecida.
+[2025-10-14 19:20:04] Detectado upload de arquivo via formulário.
+[2025-10-14 19:20:04] Arquivo salvo com sucesso em: /home/u463391921/domains/silverpay.io/public_html/user_documents/51382156/doc_4_1760469604.pdf

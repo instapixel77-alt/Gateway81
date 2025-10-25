@@ -1,0 +1,466 @@
+/* PIXUP Theme - Replicando exatamente o design das imagens fornecidas */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    /* === CORES PRINCIPAIS DA PIXUP === */
+    --pixup-primary: #4A90E2;      /* Azul principal dos ícones e botões */
+    --pixup-secondary: #6BB6FF;    /* Azul mais claro para hover */
+    --pixup-success: #28A745;      /* Verde para valores positivos */
+    --pixup-danger: #DC3545;       /* Vermelho para valores negativos */
+    --pixup-warning: #FFC107;      /* Amarelo para avisos */
+    
+    /* === CORES DE FUNDO === */
+    --pixup-bg-light: #F5F7FA;     /* Fundo principal claro */
+    --pixup-bg-white: #FFFFFF;     /* Fundo dos cards */
+    --pixup-bg-gray: #F8F9FA;      /* Fundo alternativo */
+    
+    /* === CORES DE TEXTO === */
+    --pixup-text-dark: #2C3E50;    /* Texto principal escuro */
+    --pixup-text-medium: #6C757D;  /* Texto secundário */
+    --pixup-text-light: #ADB5BD;   /* Texto terciário */
+    --pixup-text-white: #FFFFFF;   /* Texto branco */
+    
+    /* === BORDAS E SOMBRAS === */
+    --pixup-border: #E9ECEF;       /* Bordas sutis */
+    --pixup-shadow: 0 2px 8px rgba(0,0,0,0.08); /* Sombra dos cards */
+    --pixup-shadow-hover: 0 4px 16px rgba(0,0,0,0.12); /* Sombra no hover */
+    
+    /* === RAIOS DE BORDA === */
+    --pixup-radius: 12px;          /* Raio padrão dos cards */
+    --pixup-radius-small: 8px;     /* Raio pequeno */
+    --pixup-radius-large: 16px;    /* Raio grande */
+}
+
+/* === RESET E BASE === */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif !important;
+    background-color: var(--pixup-bg-light) !important;
+    color: var(--pixup-text-dark) !important;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.page {
+    background-color: var(--pixup-bg-light) !important;
+}
+
+.main-content {
+    background-color: transparent !important;
+    padding: 20px;
+}
+
+/* === HEADER === */
+.app-header {
+    background: var(--pixup-bg-white) !important;
+    border-bottom: 1px solid var(--pixup-border) !important;
+    box-shadow: var(--pixup-shadow) !important;
+}
+
+.header-link {
+    color: var(--pixup-text-medium) !important;
+}
+
+.header-link:hover {
+    color: var(--pixup-primary) !important;
+}
+
+/* === SIDEBAR === */
+.app-sidebar {
+    background: var(--pixup-bg-white) !important;
+    border-right: 1px solid var(--pixup-border) !important;
+    box-shadow: var(--pixup-shadow) !important;
+}
+
+.main-sidebar-header {
+    background: var(--pixup-bg-white) !important;
+    border-bottom: 1px solid var(--pixup-border) !important;
+}
+
+.side-menu__item {
+    color: var(--pixup-text-medium) !important;
+    border-radius: var(--pixup-radius-small) !important;
+    margin: 4px 8px !important;
+    transition: all 0.3s ease !important;
+}
+
+.side-menu__item:hover,
+.side-menu__item.active {
+    background-color: rgba(74, 144, 226, 0.1) !important;
+    color: var(--pixup-primary) !important;
+}
+
+.side-menu__icon {
+    color: var(--pixup-primary) !important;
+}
+
+/* === CARDS PRINCIPAIS === */
+.card.custom-card {
+    background: var(--pixup-bg-white) !important;
+    border: 1px solid var(--pixup-border) !important;
+    border-radius: var(--pixup-radius) !important;
+    box-shadow: var(--pixup-shadow) !important;
+    transition: all 0.3s ease !important;
+    margin-bottom: 24px !important;
+}
+
+.card.custom-card:hover {
+    box-shadow: var(--pixup-shadow-hover) !important;
+    transform: translateY(-2px) !important;
+}
+
+.card-header {
+    background: transparent !important;
+    border-bottom: 1px solid var(--pixup-border) !important;
+    padding: 20px 24px 16px 24px !important;
+}
+
+.card-body {
+    padding: 20px 24px !important;
+}
+
+.card-title {
+    color: var(--pixup-text-dark) !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    margin-bottom: 0 !important;
+}
+
+/* === VALORES MONETÁRIOS === */
+.fs-25 {
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    color: var(--pixup-text-dark) !important;
+    margin-bottom: 8px !important;
+}
+
+.fs-18 {
+    font-size: 18px !important;
+    font-weight: 600 !important;
+}
+
+.fs-15 {
+    font-size: 14px !important;
+    color: var(--pixup-text-medium) !important;
+    font-weight: 500 !important;
+}
+
+.fs-14 {
+    font-size: 13px !important;
+    color: var(--pixup-text-light) !important;
+}
+
+/* === CORES DE VALORES === */
+.text-success {
+    color: var(--pixup-success) !important;
+}
+
+.text-danger {
+    color: var(--pixup-danger) !important;
+}
+
+.customer-count.new {
+    color: var(--pixup-success) !important;
+    font-weight: 600 !important;
+}
+
+.customer-count.return {
+    color: var(--pixup-danger) !important;
+    font-weight: 600 !important;
+}
+
+/* === BOTÕES === */
+.btn {
+    border-radius: var(--pixup-radius-small) !important;
+    font-weight: 500 !important;
+    padding: 10px 20px !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-primary {
+    background-color: var(--pixup-primary) !important;
+    border-color: var(--pixup-primary) !important;
+    color: var(--pixup-text-white) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--pixup-secondary) !important;
+    border-color: var(--pixup-secondary) !important;
+    transform: translateY(-1px) !important;
+}
+
+.btn-outline-light {
+    border-color: var(--pixup-border) !important;
+    color: var(--pixup-text-medium) !important;
+    background: transparent !important;
+}
+
+.btn-outline-light:hover,
+.btn-check:checked + .btn-outline-light {
+    background-color: var(--pixup-primary) !important;
+    border-color: var(--pixup-primary) !important;
+    color: var(--pixup-text-white) !important;
+}
+
+/* === TABELAS === */
+.table {
+    background: transparent !important;
+    border-color: var(--pixup-border) !important;
+    color: var(--pixup-text-dark) !important;
+}
+
+.table thead th {
+    background: var(--pixup-bg-gray) !important;
+    color: var(--pixup-text-dark) !important;
+    font-weight: 600 !important;
+    border-color: var(--pixup-border) !important;
+    padding: 16px !important;
+}
+
+.table tbody td {
+    padding: 16px !important;
+    border-color: var(--pixup-border) !important;
+    color: var(--pixup-text-dark) !important;
+}
+
+.table-primary {
+    background-color: rgba(74, 144, 226, 0.1) !important;
+    color: var(--pixup-primary) !important;
+}
+
+.table-danger {
+    background-color: rgba(220, 53, 69, 0.1) !important;
+    color: var(--pixup-danger) !important;
+}
+
+/* === LISTA DE TRANSAÇÕES === */
+.list-group-item {
+    background: transparent !important;
+    border-color: var(--pixup-border) !important;
+    color: var(--pixup-text-dark) !important;
+    padding: 16px !important;
+    transition: all 0.3s ease !important;
+}
+
+.list-group-item:hover {
+    background: var(--pixup-bg-gray) !important;
+}
+
+/* === MODAIS === */
+.modal-content {
+    background: var(--pixup-bg-white) !important;
+    border: 1px solid var(--pixup-border) !important;
+    border-radius: var(--pixup-radius) !important;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15) !important;
+}
+
+.modal-header {
+    background: var(--pixup-bg-gray) !important;
+    border-bottom: 1px solid var(--pixup-border) !important;
+    color: var(--pixup-text-dark) !important;
+    padding: 20px 24px !important;
+}
+
+.modal-body {
+    padding: 24px !important;
+}
+
+.modal-footer {
+    background: var(--pixup-bg-gray) !important;
+    border-top: 1px solid var(--pixup-border) !important;
+    padding: 16px 24px !important;
+}
+
+/* === DROPDOWNS === */
+.dropdown-menu {
+    background: var(--pixup-bg-white) !important;
+    border: 1px solid var(--pixup-border) !important;
+    border-radius: var(--pixup-radius-small) !important;
+    box-shadow: var(--pixup-shadow-hover) !important;
+}
+
+.dropdown-item {
+    color: var(--pixup-text-dark) !important;
+    padding: 12px 16px !important;
+}
+
+.dropdown-item:hover {
+    background: var(--pixup-bg-gray) !important;
+    color: var(--pixup-primary) !important;
+}
+
+/* === FORMULÁRIOS === */
+.form-control {
+    background: var(--pixup-bg-white) !important;
+    border: 1px solid var(--pixup-border) !important;
+    border-radius: var(--pixup-radius-small) !important;
+    color: var(--pixup-text-dark) !important;
+    padding: 12px 16px !important;
+}
+
+.form-control:focus {
+    border-color: var(--pixup-primary) !important;
+    box-shadow: 0 0 0 0.2rem rgba(74, 144, 226, 0.25) !important;
+}
+
+/* === BADGES E NOTIFICAÇÕES === */
+.badge {
+    border-radius: var(--pixup-radius-small) !important;
+    font-weight: 500 !important;
+}
+
+.bg-danger {
+    background-color: var(--pixup-danger) !important;
+}
+
+.header-icon-badge {
+    background-color: var(--pixup-danger) !important;
+    color: var(--pixup-text-white) !important;
+    font-size: 10px !important;
+    padding: 4px 6px !important;
+    border-radius: 10px !important;
+}
+
+/* === BREADCRUMBS === */
+.page-header-breadcrumb p {
+    color: var(--pixup-text-dark) !important;
+    font-weight: 600 !important;
+    font-size: 24px !important;
+    margin-bottom: 0 !important;
+}
+
+/* === RESPONSIVIDADE === */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 16px;
+    }
+    
+    .card-body {
+        padding: 16px 20px !important;
+    }
+    
+    .fs-25 {
+        font-size: 24px !important;
+    }
+    
+    .page-header-breadcrumb p {
+        font-size: 20px !important;
+    }
+}
+
+/* === ANIMAÇÕES === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card.custom-card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* === SCROLLBAR PERSONALIZADA === */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--pixup-bg-gray);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--pixup-border);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--pixup-text-light);
+}
+
+/* === TOAST PERSONALIZADO === */
+.toast {
+    background: var(--pixup-bg-white) !important;
+    border: 1px solid var(--pixup-border) !important;
+    border-radius: var(--pixup-radius) !important;
+    box-shadow: var(--pixup-shadow-hover) !important;
+    color: var(--pixup-text-dark) !important;
+}
+
+.toast-success {
+    border-left: 4px solid var(--pixup-success) !important;
+}
+
+.toast-error {
+    border-left: 4px solid var(--pixup-danger) !important;
+}
+
+.toast-warning {
+    border-left: 4px solid var(--pixup-warning) !important;
+}
+
+/* === LOADING E ESTADOS === */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* === UTILITÁRIOS === */
+.text-pixup-primary {
+    color: var(--pixup-primary) !important;
+}
+
+.bg-pixup-primary {
+    background-color: var(--pixup-primary) !important;
+}
+
+.border-pixup {
+    border-color: var(--pixup-border) !important;
+}
+
+/* === CORREÇÕES ESPECÍFICAS === */
+.saldo-mes {
+    background: var(--pixup-bg-gray) !important;
+    color: var(--pixup-text-dark) !important;
+    border-top: 1px solid var(--pixup-border) !important;
+    padding: 16px 24px !important;
+    font-weight: 600 !important;
+}
+
+/* === ÍCONES === */
+.bi, .ri, .fe {
+    color: var(--pixup-primary) !important;
+}
+
+/* === DARK MODE OVERRIDE (Desabilitado para manter tema claro) === */
+[data-theme-mode="dark"] {
+    /* Forçar tema claro sempre */
+    --body-bg-rgb: 245, 247, 250;
+    --menu-bg: var(--pixup-bg-white);
+    --header-bg: var(--pixup-bg-white);
+    --custom-white: var(--pixup-bg-white);
+    --default-text-color: var(--pixup-text-dark);
+}
+
+/* === AJUSTES FINAIS === */
+.container-fluid {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.row {
+    margin: 0 -12px;
+}
+
+.col-md-6, .col-lg-3, .col-xl-3, .col-md-8, .col-lg-8, .col-xl-8, .col-md-4, .col-lg-4, .col-xl-4 {
+    padding: 0 12px;
+}
