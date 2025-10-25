@@ -158,37 +158,36 @@ if ($pdo_cards && isset($_SESSION['user_id'])) {
     }
     ?>
     <style>
-/* Paleta de Cores e Fontes - Tema NEON ADMIN (V15 - ROSA DOMINANTE) */
+/* Tema Pixup - Cores Escuras Modernas */
 :root {
-    /* --- FUNDO E BASE (Preto Absoluto) --- */
-    --dark-bg: #000000; /* Preto Absoluto */
-    --card-bg: #0A0A0A; /* Fundo de Cartão/Elemento */
-    --border-color-neon: #151515; /* Borda quase preta */
+    /* --- FUNDO E BASE --- */
+    --dark-bg: #1a1a1a; /* Fundo principal escuro */
+    --card-bg: #2d2d2d; /* Fundo de cartões */
+    --border-color-neon: #404040; /* Bordas suaves */
     
-    /* --- CORES NEON PRINCIPAIS (Máximo Brilho) --- */
-    --primary-neon-purple: #FF10F0; /* Rosa Choque / Magenta (Cor primária) */
-    --primary-neon-green: #FF10F0; /* <--- VERDE TROCADO PELO ROSA NEON */
-    --secondary-neon-blue: #00FFFF; /* Ciano/Azul Elétrico (Secundária) */
-    --accent-purple: #FF10F0; /* Rosa Choque / Magenta (Accent) */
+    /* --- CORES PRINCIPAIS (Tema Pixup) --- */
+    --primary-color: #00D4AA; /* Verde Pixup principal */
+    --secondary-color: #0099CC; /* Azul secundário */
+    --accent-color: #FF6B35; /* Laranja de destaque */
     
     /* --- TEXTO E ESTADOS --- */
-    --text-light: #F0F0F0; /* Branco Sujo */
-    --text-muted: #555555; /* Cinza escuro */
-    --danger-neon: #FF4D4D; /* Vermelho Neon */
-    --warning-neon: #FFFF00; /* Amarelo Elétrico / Limão */
-    --success-neon: #39FF14; /* Mantido o verde para cor de Sucesso (opcional) */
+    --text-light: #FFFFFF; /* Branco puro */
+    --text-muted: #B0B0B0; /* Cinza claro */
+    --text-secondary: #888888; /* Cinza médio */
+    --danger-color: #FF4757; /* Vermelho */
+    --warning-color: #FFA502; /* Amarelo/laranja */
+    --success-color: #2ED573; /* Verde sucesso */
 
-    /* --- RGB para Efeitos de Sombra/Brilho (Glow) --- */
-    --primary-rgb: 255, 16, 240; /* RGB para o Magenta/Roxo Neon (Rosa!) */
-    --secondary-rgb: 0, 255, 255; /* RGB para o Azul/Ciano Elétrico */
-    --body-bg-rgb: 0, 0, 0; /* RGB para Fundo Absoluto Preto */
-    --dark-bg-rgb: 10, 10, 10; /* RGB para Fundo de Cartão/Elemento */
-    --light-rgb: 240, 240, 240; /* RGB para o Branco Sujo (text-light) */
+    /* --- RGB para Efeitos --- */
+    --primary-rgb: 0, 212, 170; /* Verde Pixup */
+    --secondary-rgb: 0, 153, 204; /* Azul */
+    --body-bg-rgb: 26, 26, 26; /* Fundo escuro */
+    --card-bg-rgb: 45, 45, 45; /* Cartões */
 
     /* --- COMPONENTES --- */
-    --form-control-bg: #000000; /* Fundo para campos de formulário - Preto */
-    --border-color: rgba(255, 255, 255, 0.05); /* Borda muito suave e escura */
-    --menu-bg-color: #0A0A0A; /* Fundo para menus de navegação */
+    --form-control-bg: #2d2d2d;
+    --border-color: rgba(255, 255, 255, 0.1);
+    --menu-bg-color: #2d2d2d;
 }
 
         body, .side-menu__label, .fw-medium, .fs-15, p, .form-check-label, .btn, .card-title, .modal-title, .fs-14 {
@@ -196,7 +195,8 @@ if ($pdo_cards && isset($_SESSION['user_id'])) {
         }
 
         h1, h2, h3, h4, h5, h6, .fs-25, .fs-20, .fs-18, .page-header-breadcrumb {
-            font-family: 'Orbitron', sans-serif !important;
+            font-family: 'Poppins', sans-serif !important;
+            font-weight: 600 !important;
         }
         
         body {
@@ -241,58 +241,70 @@ if ($pdo_cards && isset($_SESSION['user_id'])) {
             transform: translateY(-2px);
         }
 
-        /* Header e Sidebar */
+        /* Header e Sidebar - Estilo Pixup */
         .app-header {
-            background: rgba(26, 26, 48, 0.6);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border-color-neon);
+            background: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
         }
         
         .app-sidebar, .main-sidebar-header {
             background: var(--card-bg) !important;
-            border-right: 1px solid var(--border-color-neon);
+            border-right: 1px solid var(--border-color);
         }
         
         .side-menu__item.active, .side-menu__item:hover {
-            color: var(--primary-neon-green) !important;
-            background-color: rgba(0, 240, 160, 0.1) !important;
-            box-shadow: 0 0 15px rgba(0, 240, 160, 0.3) inset;
+            color: var(--primary-color) !important;
+            background-color: rgba(0, 212, 170, 0.1) !important;
+            border-radius: 8px;
+            margin: 2px 8px;
         }
         .side-menu__icon {
-            color: var(--primary-neon-green) !important;
+            color: var(--primary-color) !important;
+        }
+        .side-menu__label {
+            color: var(--text-light) !important;
         }
         .side-menu__angle {
             color: var(--text-muted);
         }
 
-        /* Cards do Dashboard */
+        /* Cards do Dashboard - Estilo Pixup */
         .card.custom-card {
-            background-color: rgba(26, 26, 48, 0.8);
-            border: 1px solid var(--border-color-neon);
-            border-radius: 12px;
-            backdrop-filter: blur(5px);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
         }
         .card.custom-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 0 20px rgba(0, 240, 160, 0.4);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 212, 170, 0.2);
         }
         .card-header {
             background-color: transparent;
-            border-bottom: 1px solid var(--border-color-neon);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1.5rem 1.5rem 1rem 1.5rem;
         }
         .card-title {
-            color: var(--secondary-neon-blue);
-            font-weight: 600;
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
         }
         .fs-25, .fs-18 {
-            color: var(--primary-neon-green) !important;
+            color: var(--primary-color) !important;
+            font-weight: 700 !important;
         }
         .fs-15 {
-            color: var(--text-light);
+            color: var(--text-muted);
+            font-size: 0.875rem;
         }
         .page-header-breadcrumb p {
             color: var(--text-light);
+            font-size: 1.5rem;
+            font-weight: 600;
         }
         
         /* Botões de Período */
@@ -612,6 +624,60 @@ if ($pdo_cards && isset($_SESSION['user_id'])) {
         }
 
         /* ========== FIM DOS ESTILOS PIX ========== */
+        
+        /* Navegação Inferior Móvel - Estilo Pixup */
+        .mobile-bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--card-bg);
+            border-top: 1px solid var(--border-color);
+            z-index: 1000;
+            box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .bottom-nav-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 0.5rem 0;
+        }
+        
+        .bottom-nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: var(--text-muted);
+            padding: 0.5rem;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            min-width: 60px;
+        }
+        
+        .bottom-nav-item:hover,
+        .bottom-nav-item.active {
+            color: var(--primary-color);
+            background-color: rgba(0, 212, 170, 0.1);
+        }
+        
+        .bottom-nav-item i {
+            font-size: 1.2rem;
+            margin-bottom: 0.2rem;
+        }
+        
+        .bottom-nav-item span {
+            font-size: 0.7rem;
+            font-weight: 500;
+        }
+        
+        /* Ajuste do conteúdo principal para navegação móvel */
+        @media (max-width: 767.98px) {
+            .main-content {
+                padding-bottom: 80px;
+            }
+        }
 
     </style>
 </head>
@@ -697,82 +763,32 @@ if ($pdo_cards && isset($_SESSION['user_id'])) {
                         </a>
                     </li>
                     <li class="slide">
-                        <a class="side-menu__item openModal" data-target="libs/includes/falar_gerente">
-                            <i class="ri-customer-service-2-fill side-menu__icon"></i>
-                            <span class="side-menu__label">Fale com seu Gerente</span>
+                        <a class="side-menu__item openModal" data-target="libs/includes/gerar_pix">
+                            <i class="bi bi-plus-circle side-menu__icon"></i>
+                            <span class="side-menu__label">Receber Pagamento</span>
+                        </a>
+                    </li>
+                    <li class="slide">
+                        <a class="side-menu__item openModal" data-target="libs/includes/gerar_saque">
+                            <i class="bi bi-arrow-up-circle side-menu__icon"></i>
+                            <span class="side-menu__label">Transferir</span>
                         </a>
                     </li> <?php
                     if(isset($_SESSION['documents_checked']) && $_SESSION['documents_checked'] == 1) {
-                        ?> <li class="slide has-sub">
-                        <a href="javascript:void(0);" class="side-menu__item" data-bs-toggle="sub-slide">
-                            <i class="bi bi-arrow-down-up side-menu__icon"></i>
-                            <span class="side-menu__label">Transferências</span>
-                            <i class="fe fe-chevron-right side-menu__angle"></i>
-                        </a>
-                        <ul class="slide-menu child1 pages-ul">
-                            <li class="slide side-menu__label1">
-                                <a href="javascript:void(0)">Transferências</a>
-                            </li>
-                            <li class="slide">
-                                <a data-target="libs/includes/gerar_pix" class="side-menu__item openModal">Receber via Pix</a>
-                            </li>
-                            <li class="slide">
-                                <a data-target="libs/includes/gerar_saque" class="side-menu__item openModal">Transferir via Pix</a>
-                            </li>
-                            <li class="slide">
-                                <a data-target="libs/includes/transferencia_interna" class="side-menu__item openModal">Transferência Interna</a>
-                            </li>
-                            <li class="slide">
-                                <a href="/products" class="side-menu__item">Checkout Pix</a>
-                            </li>
-                        </ul>
-                        </li>
-                        <li class="slide has-sub">
-                        <a href="javascript:void(0);" class="side-menu__item" data-bs-toggle="sub-slide">
-                            <i class="bi bi-graph-up side-menu__icon"></i>
+                        ?>                     <li class="slide">
+                        <a href="cashin" class="side-menu__item">
+                            <i class="bi bi-list-ul side-menu__icon"></i>
                             <span class="side-menu__label">Relatórios</span>
-                            <i class="fe fe-chevron-right side-menu__angle"></i>
-                        </a>
-                        <ul class="slide-menu child1 pages-ul">
-                            <li class="slide side-menu__label1">
-                                <a href="javascript:void(0)">Relatórios</a>
-                            </li>
-                            <li class="slide">
-                                <a href="cashin" class="side-menu__item">Entradas PIX</a>
-                            </li>
-                            <li class="slide">
-                                <a href="cashout" class="side-menu__item">Saídas PIX</a>
-                            </li>
-                            <li class="slide">
-                                <a href="internal_transfer" class="side-menu__item">Transferência Interna</a>
-                            </li>
-                        </ul>
-                        </li>
-                        <li class="slide has-sub">
-                        <a href="javascript:void(0);" class="side-menu__item" data-bs-toggle="sub-slide">
-                            <i class="bi bi-code-slash side-menu__icon"></i>
-                            <span class="side-menu__label">API</span>
-                            <i class="fe fe-chevron-right side-menu__angle"></i>
-                        </a>
-                        <ul class="slide-menu child1 pages-ul">
-                            <li class="slide side-menu__label1">
-                                <a href="javascript:void(0)">API</a>
-                            </li>
-                            <li class="slide">
-                                <a href="keys" class="side-menu__item">Credenciais</a>
-                            </li>
-                            <li class="slide">
-                                <a href="/dev/" target="_blank" class="side-menu__item">Documentação</a>
-                            </li>
-                        </ul>
-                        </li> <?php
-                    }
-                    ?> <li class="slide">
-                        <a href="settings" class="side-menu__item">
-                            <i class="bi bi-gear side-menu__icon"></i>
-                            <span class="side-menu__label">Configurações</span>
                         </a>
                     </li>
+                    <li class="slide">
+                        <a href="keys" class="side-menu__item">
+                            <i class="bi bi-key side-menu__icon"></i>
+                            <span class="side-menu__label">Configurações</span>
+                        </a>
+                    </li> <?php
+                    }
+                    ?>
                 </ul>
                 <div class="slide-right" id="slide-right"><svg xmlns="http://www.w3.org/2000/svg" fill="#7b8191" width="24" height="24" viewBox="0 0 24 24">
                         <path d="M10.707 17.707 16.414 12l-5.707-5.707-1.414 1.414L13.586 12l-4.293 4.293z"></path>
@@ -784,7 +800,18 @@ if ($pdo_cards && isset($_SESSION['user_id'])) {
         <div class="container-fluid">
             <div class="d-flex align-items-center justify-content-between my-4 page-header-breadcrumb flex-wrap gap-2">
                 <div>
-                    <p class="fw-medium fs-20 mb-0">Visão Geral</p>
+                    <p class="fw-medium fs-20 mb-0">Boas vindas, João</p>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                    <div class="bg-primary rounded-circle p-2" style="background-color: rgba(0, 212, 170, 0.2) !important;">
+                        <i class="bi bi-calendar3 text-primary" style="color: var(--primary-color) !important;"></i>
+                    </div>
+                    <div class="bg-primary rounded-circle p-2" style="background-color: rgba(0, 212, 170, 0.2) !important;">
+                        <i class="bi bi-brightness-high text-primary" style="color: var(--primary-color) !important;"></i>
+                    </div>
+                    <div class="bg-primary rounded-circle p-2" style="background-color: rgba(0, 212, 170, 0.2) !important;">
+                        <i class="bi bi-bell text-primary" style="color: var(--primary-color) !important;"></i>
+                    </div>
                 </div>
             </div>
             <div class="row">
@@ -792,67 +819,90 @@ if ($pdo_cards && isset($_SESSION['user_id'])) {
                     <div class="row">
                         <div class="col-md-6 col-lg-3 col-xl-3">
                             <div class="card custom-card overflow-hidden">
-                                <div class="card-body p-0">
-                                    <div class="mb-2 p-3 pb-0">
-                                        <div class="flex-fill fs-15">Saldo Disponível</div>
-                                    </div>
-                                    <div class="d-flex flex-column ps-3">
-                                        <div class="flex-fill">
-                                            <div class="fs-25 fw-normal mb-2"> R$ <?= str_replace('.', ',', number_format($_SESSION['balance'], 2)) ?> </div>
+                                <div class="card-body p-4">
+                                    <div class="d-flex align-items-center justify-content-between mb-3">
+                                        <div class="fs-15 text-muted">Saldo Disponível</div>
+                                        <div class="bg-primary rounded-circle p-2" style="background-color: rgba(0, 212, 170, 0.2) !important;">
+                                            <i class="bi bi-wallet2 text-primary" style="color: var(--primary-color) !important;"></i>
                                         </div>
-                                        <div id="sales-card" class="crm-card-chart"></div>
                                     </div>
+                                    <div class="fs-25 fw-bold mb-1"> R$ <?= str_replace('.', ',', number_format($_SESSION['balance'], 2)) ?> </div>
+                                    <div class="fs-12 text-muted">Saldo disponível para saque</div>
                                 </div>
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-3 col-xl-3">
                             <div class="card custom-card overflow-hidden">
-                                <div class="card-body p-0">
-                                    <div class="mb-2 p-3 pb-0">
-                                        <div class="flex-fill fs-15">Faturamento</div>
-                                    </div>
-                                    <div class="d-flex flex-column ps-3">
-                                        <div class="flex-fill">
-                                            <div class="fs-25 fw-normal mb-2">R$ <?= str_replace('.', ',', number_format($totalAmount, 2)) ?></div>
+                                <div class="card-body p-4">
+                                    <div class="d-flex align-items-center justify-content-between mb-3">
+                                        <div class="fs-15 text-muted">Recebido Hoje</div>
+                                        <div class="bg-success rounded-circle p-2" style="background-color: rgba(46, 213, 115, 0.2) !important;">
+                                            <i class="bi bi-arrow-down-circle text-success" style="color: var(--success-color) !important;"></i>
                                         </div>
-                                        <div id="revenue-card" class="crm-card-chart"></div>
                                     </div>
+                                    <div class="fs-25 fw-bold mb-1">R$ 0,00</div>
+                                    <div class="fs-12 text-muted">Total faturado no dia</div>
                                 </div>
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-3 col-xl-3">
                             <div class="card custom-card overflow-hidden">
-                                <div class="card-body p-0">
-                                    <div class="mb-2 p-3 pb-0">
-                                        <div class="flex-fill fs-15">Ticket Médio</div>
-                                    </div>
-                                    <div class="d-flex flex-column ps-3">
-                                        <div class="flex-fill">
-                                            <div class="fs-25 fw-normal mb-2">R$ <?= str_replace('.', ',', number_format($averageAmount, 2)) ?></div>
+                                <div class="card-body p-4">
+                                    <div class="d-flex align-items-center justify-content-between mb-3">
+                                        <div class="fs-15 text-muted">Bloqueio Cautelar</div>
+                                        <div class="bg-warning rounded-circle p-2" style="background-color: rgba(255, 165, 2, 0.2) !important;">
+                                            <i class="bi bi-lock text-warning" style="color: var(--warning-color) !important;"></i>
                                         </div>
-                                        <div id="customers-card" class="crm-card-chart"></div>
                                     </div>
+                                    <div class="fs-25 fw-bold mb-1">R$ 0,00</div>
+                                    <div class="fs-12 text-muted">MEDs em disputa</div>
                                 </div>
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-3 col-xl-3">
                             <div class="card custom-card overflow-hidden">
-                                <div class="card-body p-0">
-                                    <div class="mb-2 p-3 pb-0">
-                                        <div class="flex-fill fs-15">Quantidade de Transações</div>
-                                    </div>
-                                    <div class="d-flex flex-column ps-3">
-                                        <div class="flex-fill">
-                                            <div class="fs-25 fw-normal mb-2"><?= $transactionCount ?></div>
+                                <div class="card-body p-4">
+                                    <div class="d-flex align-items-center justify-content-between mb-3">
+                                        <div class="fs-15 text-muted">Faturamento Total</div>
+                                        <div class="bg-info rounded-circle p-2" style="background-color: rgba(0, 153, 204, 0.2) !important;">
+                                            <i class="bi bi-graph-up text-info" style="color: var(--secondary-color) !important;"></i>
                                         </div>
-                                        <div id="orders-card" class="crm-card-chart"></div>
                                     </div>
+                                    <div class="fs-25 fw-bold mb-1">R$ <?= str_replace('.', ',', number_format($totalAmount, 2)) ?></div>
+                                    <div class="fs-12 text-muted">Valor total de vendas</div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+            
+            <!-- Seção Taxa de Estorno -->
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="card custom-card">
+                        <div class="card-body p-4">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h6 class="mb-2" style="color: var(--text-light);">Taxa de estorno</h6>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <div class="fs-20 fw-bold" style="color: var(--primary-color);">0,19%</div>
+                                        <div class="bg-primary rounded p-1 px-2" style="background-color: rgba(0, 212, 170, 0.2) !important;">
+                                            <i class="bi bi-arrow-repeat" style="color: var(--primary-color);"></i>
+                                        </div>
+                                    </div>
+                                    <div class="fs-12 text-muted mt-1">Lançamentos futuros</div>
+                                </div>
+                                <div class="col-md-4 text-end">
+                                    <div class="fs-25 fw-bold mb-1">R$ 0,00</div>
+                                    <div class="fs-12 text-muted">Valor em lançamentos futuros</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
             <div class="row">
                 <div class="col-md-12 col-lg-12 col-xl-12">
                     <div class="card custom-card overflow-hidden">
@@ -1072,6 +1122,28 @@ if ($pdo_cards && isset($_SESSION['user_id'])) {
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+    
+    <!-- Navegação Inferior Móvel - Estilo Pixup -->
+    <div class="mobile-bottom-nav d-md-none">
+        <div class="bottom-nav-container">
+            <a href="./" class="bottom-nav-item active">
+                <i class="bi bi-house"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="bottom-nav-item openModal" data-target="libs/includes/gerar_pix">
+                <i class="bi bi-plus-circle"></i>
+                <span>Receber</span>
+            </a>
+            <a href="cashin" class="bottom-nav-item">
+                <i class="bi bi-list-ul"></i>
+                <span>Relatórios</span>
+            </a>
+            <a href="keys" class="bottom-nav-item">
+                <i class="bi bi-key"></i>
+                <span>Config</span>
+            </a>
         </div>
     </div>
 </div>

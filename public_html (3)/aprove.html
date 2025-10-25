@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprovação de Conta - Silver Pay</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Paleta de Cores - Tema NEON ADMIN (Sincronizada para Aprovação) */
+        :root {
+            /* --- FUNDO E BASE (Preto Absoluto) --- */
+            --dark-bg: #000000; /* Preto Absoluto */
+            --card-bg: #0A0A0A; /* Fundo de Cartão/Elemento */
+            --border-color-neon: #151515; /* Borda quase preta */
+            
+            /* --- CORES NEON PRINCIPAIS (Rosa Dominante) --- */
+            --primary-neon-purple: #FF10F0; /* Rosa Choque / Magenta */
+            --secondary-neon-blue: #00FFFF; /* Ciano/Azul Elétrico */
+            --accent-cyan: #39FF14; /* Verde Elétrico */
+
+            /* Mapeamento de Vars Antigas */
+            --primary-purple: var(--primary-neon-purple);
+            --primary-purple-hover: #8B008B; /* Cor de hover escura */
+            --dark: var(--dark-bg);
+            --light-text: #F0F0F0; /* Branco Sujo */
+            --white-text: var(--light-text);
+            --gray-text: #555555; /* Cinza escuro */
+            --light-bg: var(--dark-bg); /* Fundo Claro -> Preto */
+            --dark-bg-text: var(--light-text); /* Cor de texto invertida */
+            
+            --primary-rgb: 255, 16, 240;
+            --secondary-rgb: 0, 255, 255;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark);
+            color: var(--light-text);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header e Navbar */
+        .header {
+            background-color: var(--card-bg); /* Fundo Escuro */
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--border-color-neon);
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary-purple);
+            text-shadow: 0 0 5px var(--primary-purple);
+        }
+
+        /* Conteúdo Principal */
+        .main-content {
+            padding: 4rem 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .main-content h1 {
+            font-size: 2.5rem;
+            color: var(--primary-purple);
+            text-shadow: 0 0 8px rgba(var(--primary-rgb), 0.7);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .steps-container {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .step-card {
+            background-color: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+            /* REMOVENDO BORDA COLORIDA LATERAL */
+            border-left: 5px solid var(--card-bg); 
+            border: 1px solid var(--border-color-neon);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-purple); /* Adiciona o brilho/cor no hover */
+            box-shadow: 0 0 20px rgba(var(--primary-rgb), 0.4);
+        }
+
+        .step-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: var(--secondary-neon-blue); /* Ciano para destaque */
+            text-shadow: 0 0 3px var(--secondary-neon-blue);
+        }
+
+        .step-card p {
+            font-size: 1rem;
+            color: var(--light-text);
+        }
+
+        .step-card ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin-top: 1rem;
+        }
+
+        .step-card ul li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 0.5rem;
+            color: var(--light-text);
+        }
+
+        .step-card ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent-cyan); /* Verde Neon para check */
+            text-shadow: 0 0 5px var(--accent-cyan);
+            font-weight: 700;
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            margin-top: 1.5rem;
+            background-color: var(--secondary-neon-blue); /* Ciano para CTA */
+            color: var(--dark); /* Texto Escuro no botão neon */
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 0 10px rgba(var(--secondary-rgb), 0.7);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #00BFFF; 
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(var(--secondary-rgb), 1.0);
+        }
+
+        /* Botão Fixo do WhatsApp */
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            background-color: var(--accent-cyan); /* Verde Neon */
+            color: var(--dark);
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2rem;
+            box-shadow: 0 0 15px rgba(var(--primary-rgb), 0.7);
+            transition: transform 0.3s ease;
+        }
+
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px rgba(var(--primary-rgb), 1.0);
+        }
+
+        /* Rodapé */
+        .footer {
+            background-color: var(--card-bg);
+            color: var(--gray-text);
+            text-align: center;
+            padding: 2rem 1rem;
+            border-top: 1px solid var(--border-color-neon);
+            box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .footer p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                padding: 2rem 1rem;
+            }
+            .main-content h1 {
+                font-size: 2rem;
+            }
+            .step-card {
+                padding: 1.5rem;
+            }
+            .step-card h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Silver Pay</div>
+    </header>
+
+    <main class="main-content">
+        <h1>Como Aprovar Minha Conta na Silver Pay?</h1>
+        <p style="text-align: center; margin-bottom: 2.5rem; color: var(--gray-text);">
+            Siga os passos abaixo para ter sua conta aprovada e começar a operar em nossa plataforma.
+        </p>
+
+        <div class="steps-container">
+            <div class="step-card">
+                <h2>Passo 1: Crie a sua Conta</h2>
+                <p>O primeiro passo é se cadastrar em nossa plataforma, escolhendo o tipo de conta que melhor se adapta a você:</p>
+                <ul>
+                    <li>Conta Pessoa Física: para transações individuais.</li>
+                    <li>Conta Pessoa Jurídica: para empresas e negócios.</li>
+                </ul>
+            </div>
+
+            <div class="step-card">
+                <h2>Passo 2: Configure sua Conta e Envie os Documentos</h2>
+                <p>Após criar sua conta, siga as instruções no painel de controle:</p>
+                <ul>
+                    <li>Ative o seu PIN de segurança no dashboard e salve-o em um local seguro.</li>
+                    <li>Envie os documentos necessários. Lembre-se:
+                        <ul>
+                            <li>Pessoa Física: não precisa enviar contrato social.</li>
+                            <li>Pessoa Jurídica: é obrigatório enviar o contrato social.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="step-card">
+                <h2>Passo 3: Fale com o Suporte</h2>
+                <p>Para agilizar a aprovação, entre em contato com nosso suporte via WhatsApp. Tenha em mãos o seu usuário para facilitar o processo:</p>
+                <div style="text-align: center;">
+                    <a href="https://wa.me/5562976017200" target="_blank" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Solicitar Ativação
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <a href="https://wa.me/5562976017200" target="_blank" class="whatsapp-button">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer class="footer">
+        <p>&copy; 2025 Silver Pay. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
