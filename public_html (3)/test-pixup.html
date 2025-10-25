@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr" data-nav-layout="vertical" data-theme-mode="light" data-header-styles="light" data-menu-styles="light" data-toggled="close">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Interface Pixup</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link href="assets/libs/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/icons.css" rel="stylesheet">
+    <link href="assets/css/pixup-theme.css" rel="stylesheet">
+    
+    <style>
+        /* Garantir que o tema Pixup seja aplicado */
+        * {
+            font-family: 'Poppins', sans-serif !important;
+        }
+        
+        body {
+            background-color: #F5F7FA !important;
+            color: #2C3E50 !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="main-header-container container-fluid">
+                <div class="header-content-left">
+                    <div class="header-element">
+                        <div class="horizontal-logo">
+                            <a href="#" class="header-logo">
+                                <img src="assets/images/brand-logos/toggle-logo.png" alt="logo" class="desktop-logo" style="height: 2rem;">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <ul class="header-content-right">
+                    <li class="header-element custom-dropdown">
+                        <a href="#" class="header-link position-relative">
+                            <i class="bi bi-bell header-link-icon"></i>
+                            <span class="badge bg-danger rounded-pill header-icon-badge">3</span>
+                        </a>
+                    </li>
+                    <li class="header-element custom-dropdown">
+                        <a href="#" class="header-link">
+                            <i class="ri-user-line header-link-icon"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="app-sidebar sticky">
+            <div class="main-sidebar-header">
+                <a href="#" class="header-logo d-flex align-items-center">
+                    <img src="assets/images/brand-logos/desktop-logo.png" alt="logo" class="desktop-logo" style="height: 2.5rem;">
+                </a>
+            </div>
+            <div class="main-sidebar">
+                <nav class="main-menu-container nav nav-pills flex-column">
+                    <ul class="main-menu">
+                        <li class="slide">
+                            <a href="#" class="side-menu__item active">
+                                <i class="bi bi-house side-menu__icon"></i>
+                                <span class="side-menu__label">Dashboard</span>
+                            </a>
+                        </li>
+                        <li class="slide">
+                            <a href="#" class="side-menu__item">
+                                <i class="bi bi-arrow-down-up side-menu__icon"></i>
+                                <span class="side-menu__label">Transferências</span>
+                            </a>
+                        </li>
+                        <li class="slide">
+                            <a href="#" class="side-menu__item">
+                                <i class="bi bi-graph-up side-menu__icon"></i>
+                                <span class="side-menu__label">Relatórios</span>
+                            </a>
+                        </li>
+                        <li class="slide">
+                            <a href="#" class="side-menu__item">
+                                <i class="bi bi-gear side-menu__icon"></i>
+                                <span class="side-menu__label">Configurações</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="main-content app-content">
+            <div class="container-fluid">
+                <!-- Page Header -->
+                <div class="d-flex align-items-center justify-content-between my-4 page-header-breadcrumb flex-wrap gap-2">
+                    <div>
+                        <p class="fw-medium fs-20 mb-0">Boas vindas, João</p>
+                    </div>
+                </div>
+
+                <!-- Cards Row -->
+                <div class="row">
+                    <div class="col-md-6 col-lg-3 col-xl-3">
+                        <div class="card custom-card overflow-hidden">
+                            <div class="card-body p-0">
+                                <div class="mb-2 p-3 pb-0">
+                                    <div class="flex-fill fs-15">Saldo Disponível</div>
+                                </div>
+                                <div class="d-flex flex-column ps-3">
+                                    <div class="flex-fill">
+                                        <div class="fs-25 fw-normal mb-2">R$ 76,09</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3 col-xl-3">
+                        <div class="card custom-card overflow-hidden">
+                            <div class="card-body p-0">
+                                <div class="mb-2 p-3 pb-0">
+                                    <div class="flex-fill fs-15">Recebido Hoje</div>
+                                </div>
+                                <div class="d-flex flex-column ps-3">
+                                    <div class="flex-fill">
+                                        <div class="fs-25 fw-normal mb-2">R$ 10,00</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3 col-xl-3">
+                        <div class="card custom-card overflow-hidden">
+                            <div class="card-body p-0">
+                                <div class="mb-2 p-3 pb-0">
+                                    <div class="flex-fill fs-15">Bloqueio Cautelar</div>
+                                </div>
+                                <div class="d-flex flex-column ps-3">
+                                    <div class="flex-fill">
+                                        <div class="fs-25 fw-normal mb-2">R$ 0,00</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3 col-xl-3">
+                        <div class="card custom-card overflow-hidden">
+                            <div class="card-body p-0">
+                                <div class="mb-2 p-3 pb-0">
+                                    <div class="flex-fill fs-15">Faturamento Total</div>
+                                </div>
+                                <div class="d-flex flex-column ps-3">
+                                    <div class="flex-fill">
+                                        <div class="fs-25 fw-normal mb-2">R$ 28.801,65</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chart Card -->
+                <div class="row">
+                    <div class="col-md-12 col-lg-12 col-xl-12">
+                        <div class="card custom-card overflow-hidden">
+                            <div class="card-header justify-content-between">
+                                <div class="card-title">Total Transacionado Por Período</div>
+                                <div class="btn-group" role="group">
+                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio1" checked>
+                                    <label class="btn btn-outline-light" for="btnradio1">Últimos 7 dias</label>
+                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio2">
+                                    <label class="btn btn-outline-light" for="btnradio2">Mês Atual</label>
+                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio3">
+                                    <label class="btn btn-outline-light" for="btnradio3">Semestre</label>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div style="height: 200px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px;">
+                                    Gráfico de Transações
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Row -->
+                <div class="row d-flex align-items-stretch">
+                    <!-- Report Table -->
+                    <div class="col-md-8 col-lg-8 col-xl-8 h-100">
+                        <div class="card custom-card h-100">
+                            <div class="card-header">
+                                <div class="card-title">Relatório do Mês Atual</div>
+                            </div>
+                            <div class="table-responsive">
+                                <table class="table text-nowrap">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Entradas</th>
+                                            <th scope="col" class="text-end">Valor</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <th scope="row">PIX</th>
+                                            <td class="text-end"><span>R$ 1.500,00</span></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Transferência</th>
+                                            <td class="text-end"><span>R$ 800,00</span></td>
+                                        </tr>
+                                    </tbody>
+                                    <tr class="table-primary">
+                                        <th scope="row">Total Entradas</th>
+                                        <td class="text-end"><span>R$ 2.300,00</span></td>
+                                    </tr>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Saídas</th>
+                                            <th scope="col" class="text-end">Valor</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <th scope="row">PIX API</th>
+                                            <td class="text-end"><span>R$ 500,00</span></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Transferência</th>
+                                            <td class="text-end"><span>R$ 300,00</span></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">Taxas</th>
+                                            <td class="text-end"><span>R$ 50,00</span></td>
+                                        </tr>
+                                    </tbody>
+                                    <tr class="table-danger">
+                                        <th scope="row">Total Saídas</th>
+                                        <td class="text-end"><span>R$ 850,00</span></td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <p class="text-center saldo-mes">SALDO DO MÊS: R$ 1.450,00</p>
+                        </div>
+                    </div>
+
+                    <!-- Recent Transactions -->
+                    <div class="col-md-4 col-lg-4 col-xl-4 h-100">
+                        <div class="card custom-card overflow-hidden h-100">
+                            <div class="card-header justify-content-between">
+                                <div class="card-title">Resumo Últimas Transações</div>
+                            </div>
+                            <div class="card-body p-0 crm-card-chart">
+                                <div class="row border-bottom pb-3" style="margin: 20px 0;">
+                                    <div class="col ps-3 p-0">
+                                        <div class="text-center">
+                                            <span class="fs-18 customer-count new">R$ 2.300,00</span>
+                                            <div class="fs-14">Entradas</div>
+                                        </div>
+                                    </div>
+                                    <div class="col pe-3 p-0">
+                                        <div class="text-center">
+                                            <span class="fs-18 customer-count return">R$ 850,00</span>
+                                            <div class="fs-14">Saídas</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <ul class="list-group list-group-flush ultimas_transacoes">
+                                        <li class="list-group-item">
+                                            <div class="d-flex align-items-center">
+                                                <div class="avatar avatar-md online avatar-rounded me-2">
+                                                    <img src="assets/images/currencies/pix.png" alt="pix" style="width: 40px; height: 40px;">
+                                                </div>
+                                                <div class="flex-fill">
+                                                    <span class="fs-14">Maria Silva</span>
+                                                    <div class="fs-12 text-muted">PIX Recebido</div>
+                                                </div>
+                                                <div class="ms-auto text-end">
+                                                    <span class="text-success fw-semibold">+ R$ 150,00</span>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="list-group-item">
+                                            <div class="d-flex align-items-center">
+                                                <div class="avatar avatar-md online avatar-rounded me-2">
+                                                    <img src="assets/images/currencies/pix.png" alt="pix" style="width: 40px; height: 40px;">
+                                                </div>
+                                                <div class="flex-fill">
+                                                    <span class="fs-14">João Santos</span>
+                                                    <div class="fs-12 text-muted">Transferência</div>
+                                                </div>
+                                                <div class="ms-auto text-end">
+                                                    <span class="text-danger fw-semibold">- R$ 75,00</span>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

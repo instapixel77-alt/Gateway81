@@ -1,0 +1,23 @@
+# Ativar o mecanismo de reescrita
+RewriteEngine On
+
+# Ocultar a extensão .php
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^\.]+)$ $1.php [L]
+
+# Ocultar a extensão .html
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^\.]+)$ $1.html [L]
+
+# Bloqueia o acesso a arquivos sensíveis
+<FilesMatch "^\.(env|json|yaml|yml|xml|ini|log|txt)$">
+    Require all denied
+</FilesMatch>
+
+# Páginas de erro personalizadas
+ErrorDocument 400 /400.html
+ErrorDocument 401 /401.html
+ErrorDocument 403 /403.html
+ErrorDocument 404 /404.html
+ErrorDocument 500 /500.html
+ErrorDocument 503 /503.html
