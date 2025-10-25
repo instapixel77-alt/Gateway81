@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erro no Servidor | 500</title>
+  <style>
+    :root {
+      --primary: #19e0b5;
+      --primary-dark: #00c9a3;
+      --dark: #000000;
+      --light: #ffffff;
+      --gray: #f5f5f5;
+      --error: #ff4d4d;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--dark);
+      color: var(--light);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+    
+    .container {
+      position: relative;
+      z-index: 2;
+      padding: 2rem;
+      max-width: 800px;
+    }
+    
+    .error-code {
+      font-size: 8rem;
+      font-weight: 900;
+      margin-bottom: 1rem;
+      background: linear-gradient(to right, var(--error), #ff7676);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      line-height: 1;
+      position: relative;
+      display: inline-block;
+    }
+    
+    .error-code::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 4px;
+      background: var(--error);
+      border-radius: 2px;
+    }
+    
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: var(--light);
+    }
+    
+    p {
+      font-size: 1.2rem;
+      margin: 0 auto 2rem;
+      opacity: 0.8;
+      max-width: 600px;
+    }
+    
+    .tech-details {
+      background: rgba(255, 77, 77, 0.1);
+      border-left: 4px solid var(--error);
+      padding: 1rem;
+      margin: 2rem 0;
+      text-align: left;
+      font-family: 'Courier New', monospace;
+      font-size: 0.9rem;
+      border-radius: 0 4px 4px 0;
+      display: none; /* Inicialmente oculto */
+    }
+    
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: var(--dark);
+      padding: 0.8rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      border: 2px solid var(--primary);
+      margin: 0 0.5rem;
+      cursor: pointer;
+    }
+    
+    .btn:hover {
+      background: transparent;
+      color: var(--primary);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(25, 224, 181, 0.3);
+    }
+    
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+    }
+    
+    .btn-outline:hover {
+      background: var(--primary);
+      color: var(--dark);
+    }
+    
+    .btn-error {
+      background: var(--error);
+      border-color: var(--error);
+      color: white;
+    }
+    
+    .btn-error:hover {
+      background: transparent;
+      color: var(--error);
+    }
+    
+    /* Animação do servidor */
+    .server-container {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      margin: 2rem auto;
+    }
+    
+    .server {
+      position: absolute;
+      width: 150px;
+      height: 180px;
+      background: linear-gradient(145deg, #2a2a2a, #1a1a1a);
+      border-radius: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      overflow: hidden;
+    }
+    
+    .server::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 20px;
+      background: linear-gradient(to right, #333, #444, #333);
+    }
+    
+    .led {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--error);
+      top: 30px;
+      right: 15px;
+      box-shadow: 0 0 10px var(--error);
+      animation: pulse 1.5s infinite;
+    }
+    
+    .vent {
+      position: absolute;
+      bottom: 15px;
+      width: 120px;
+      height: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      justify-content: space-between;
+    }
+    
+    .vent-line {
+      width: 5px;
+      height: 100%;
+      background: #444;
+      border-radius: 3px;
+    }
+    
+    @keyframes pulse {
+      0% { opacity: 0.3; }
+      50% { opacity: 1; }
+      100% { opacity: 0.3; }
+    }
+    
+    /* Responsivo */
+    @media (max-width: 768px) {
+      .error-code {
+        font-size: 5rem;
+      }
+      
+      h2 {
+        font-size: 1.5rem;
+      }
+      
+      p {
+        font-size: 1rem;
+      }
+      
+      .btn {
+        display: block;
+        margin: 0.5rem auto;
+        max-width: 200px;
+      }
+      
+      .server-container {
+        width: 150px;
+        height: 150px;
+      }
+      
+      .server {
+        width: 120px;
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Ilustração do servidor -->
+    <div class="server-container">
+      <div class="server">
+        <div class="led"></div>
+        <div class="vent">
+          <div class="vent-line"></div>
+          <div class="vent-line"></div>
+          <div class="vent-line"></div>
+          <div class="vent-line"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="error-code">500</div>
+    <h2>ERRO INTERNO DO SERVIDOR</h2>
+    <p>Nosso servidor encontrou uma situação com a qual não sabe lidar. Nossa equipe já foi notificada e está trabalhando para resolver o problema.</p>
+    
+    <div class="tech-details" id="techDetails">
+      <strong>Detalhes técnicos:</strong><br>
+      Error: Internal Server Error<br>
+      Status Code: 500<br>
+      Path: <span id="errorPath"></span><br>
+      Timestamp: <span id="errorTime"></span>
+    </div>
+    
+    <div class="btn-group">
+      <a href="/" class="btn">Página Inicial</a>
+      <button onclick="toggleDetails()" class="btn btn-outline">Detalhes Técnicos</button>
+      <a href="mailto:suporte@exemplo.com" class="btn btn-error">Reportar Erro</a>
+    </div>
+  </div>
+
+  <script>
+    // Mostrar detalhes técnicos
+    function toggleDetails() {
+      const details = document.getElementById('techDetails');
+      details.style.display = details.style.display === 'block' ? 'none' : 'block';
+      
+      // Preencher informações dinâmicas
+      if(details.style.display === 'block') {
+        document.getElementById('errorPath').textContent = window.location.pathname;
+        document.getElementById('errorTime').textContent = new Date().toLocaleString();
+      }
+    }
+    
+    // Efeito de digitação
+    const h2 = document.querySelector('h2');
+    const text = h2.textContent;
+    h2.textContent = '';
+    
+    let i = 0;
+    const typeWriter = setInterval(() => {
+      if (i < text.length) {
+        h2.textContent += text.charAt(i);
+        i++;
+      } else {
+        clearInterval(typeWriter);
+      }
+    }, 100);
+  </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+[2025-09-16 21:08:18] [verify_2fa.php] Início da verificação 2FA
+[2025-09-16 21:08:18] [verify_2fa.php] Verificando código: 015902 com secret: MGZNP2RUJZTIQOWG
+[2025-09-16 21:08:18] [verify_2fa.php] 2FA ativado para usuário: 32972090
+[2025-09-17 15:31:38] [verify_2fa.php] Início da verificação 2FA
+[2025-09-17 15:31:39] [verify_2fa.php] Verificando código: 219951 com secret: LWOGPPHBRWCN5E3M
+[2025-09-17 15:31:39] [verify_2fa.php] 2FA ativado para usuário: 63804728
+[2025-09-26 14:10:34] [verify_2fa.php] Início da verificação 2FA
+[2025-09-26 14:10:34] [verify_2fa.php] Verificando código: 000000 com secret: EOM66SGRFCX2FIGR
+[2025-09-26 14:10:34] [verify_2fa.php] Código inválido: 000000
+[2025-09-26 19:02:25] [disable_2fa.php] Início da desativação 2FA
+[2025-09-26 19:02:25] [disable_2fa.php] 2FA desativado com sucesso para usuário: 70187904
+[2025-09-26 19:02:25] [disable_2fa.php] Resposta: {"success":true,"message":"Autentica\u00e7\u00e3o 2FA desativada com sucesso!"}
+[2025-09-26 23:14:03] [verify_2fa.php] Início da verificação 2FA
+[2025-09-26 23:14:03] [verify_2fa.php] Verificando código: 742146 com secret: 57EMHL326KSHW4NW
+[2025-09-26 23:14:03] [verify_2fa.php] 2FA ativado para usuário: 70187904
+[2025-09-27 16:31:53] [verify_2fa.php] Início da verificação 2FA
+[2025-09-27 16:31:53] [verify_2fa.php] Verificando código: 000000 com secret: EOM66SGRFCX2FIGR
+[2025-09-27 16:31:53] [verify_2fa.php] Código inválido: 000000
+[2025-09-30 03:07:51] [verify_2fa.php] Início da verificação 2FA
+[2025-09-30 03:07:51] [verify_2fa.php] Verificando código: 960584 com secret: ZOXPUTCJ2TU4X74T
+[2025-09-30 03:07:51] [verify_2fa.php] 2FA ativado para usuário: 15363794
+[2025-09-30 15:10:19] [verify_2fa.php] Início da verificação 2FA
+[2025-09-30 15:10:19] [verify_2fa.php] Verificando código: 000000 com secret: EOM66SGRFCX2FIGR
+[2025-09-30 15:10:19] [verify_2fa.php] Código inválido: 000000
+[2025-10-03 02:56:21] [verify_2fa.php] Início da verificação 2FA
+[2025-10-03 02:56:21] [verify_2fa.php] Verificando código: 047866 com secret: FG5JTETQNOAVA5KU
+[2025-10-03 02:56:21] [verify_2fa.php] 2FA ativado para usuário: 94313992
+[2025-10-05 02:24:53] [verify_2fa.php] Início da verificação 2FA
+[2025-10-05 02:24:53] [verify_2fa.php] Verificando código: 574082 com secret: UDZA4GA7PXWASLNO
+[2025-10-05 02:24:53] [verify_2fa.php] 2FA ativado para usuário: 70187904
+[2025-10-05 20:37:12] [verify_2fa.php] Início da verificação 2FA
+[2025-10-05 20:37:12] [verify_2fa.php] Verificando código: 129796 com secret: KJYDGRYZAYQAZPRA
+[2025-10-05 20:37:12] [verify_2fa.php] 2FA ativado para usuário: 71647584
+[2025-10-14 19:21:31] [verify_2fa.php] Início da verificação 2FA
+[2025-10-14 19:21:31] [verify_2fa.php] Verificando código: 060308 com secret: L5AUWW7N3IOL6ABY
+[2025-10-14 19:21:31] [verify_2fa.php] Código inválido: 060308
